@@ -2,8 +2,12 @@ Denne repositoryen er til bruk for faget IS-105 Datakommunikasjon og operativssy
 Repositoryen tilhører gruppenavn ComIT som består av 5 forskjellige studenter: 
 
 Rostrup - Jørgen Christian Arentz Rostrup 
+
 vuongnewguy - Vuong Vo Nguyen
+
 Shogun4466 - Ørjan Skjerpingstad Mortensen
+
 Exscalibur - Benjamin Sarpong 
+
 tivik15 - Tor Ivar Martin Vik
 
